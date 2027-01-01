@@ -1,0 +1,57 @@
+{
+  "shop": "Warung Bu Sari",
+  "items": [
+    {
+      "name": "2kg beras",
+      "qty": 1,
+      "unit_price": 30000,
+      "line_total": 30000,
+      "uncertain": false
+    },
+    {
+      "name": "1 minyak",
+      "qty": 1,
+      "unit_price": 21000,
+      "line_total": 21000,
+      "uncertain": false
+    },
+    {
+      "name": "3 telur",
+      "qty": 3,
+      "unit_price": 28000,
+      "line_total": 84000,
+      "uncertain": true
+    },
+    {
+      "name": "gula 1kg",
+      "qty": 1,
+      "unit_price": 17500,
+      "line_total": 17500,
+      "uncertain": false
+    },
+    {
+      "name": "kopi",
+      "qty": 1,
+      "unit_price": 12000,
+      "line_total": 12000,
+      "uncertain": false
+    }
+  ],
+  "stated_total": 164500,
+  "computed_total": 164500,
+  "matches": true,
+  "warnings": [
+    "3 telur: harga tunggal di nota dianggap total baris (84.000), bukan harga satuan — cek lagi.",
+    "3 telur: bacaan ragu — cek lagi."
+  ],
+  "raw_model_reply": "{\n    \"shop\": \"Warung Bu Sari\",\n    \"items\": [\n        {\n            \"name\": \"2kg beras\",\n            \"qty\": 1,\n            \"unit_price\": \"30rb\",\n            \"line_total\": \"30rb\",\n            \"uncertain\": false\n        },\n        {\n            \"name\": \"1 minyak\",\n            \"qty\": 1,\n            \"unit_price\": \"21rb\",\n            \"line_total\": \"21rb\",\n            \"uncertain\": false\n        },\n        {\n            \"name\": \"3 telur\",\n            \"qty\": 3,\n            \"unit_price\": \"84rb\",\n            \"line_total\": \"252rb\",\n            \"uncertain\": false\n        },\n        {\n            \"name\": \"gula 1kg\",\n            \"qty\": 1,\n            \"unit_price\": \"17.500\",\n            \"line_total\": \"17.500\",\n            \"uncertain\": false\n        },\n        {\n            \"name\": \"kopi\",\n            \"qty\": 1,\n            \"unit_price\": \"12rb\",\n            \"line_total\": \"12rb\",\n            \"uncertain\": false\n        }\n    ],\n    \"total\": \"164.500\"\n}",
+  "elapsed_s": 28.7,
+  "usage": {
+    "completion_tokens": 310,
+    "prompt_tokens": 858,
+    "total_tokens": 1168,
+    "prompt_tokens_details": {
+      "cached_tokens": 854
+    }
+  }
+}

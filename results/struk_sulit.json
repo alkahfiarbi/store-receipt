@@ -1,0 +1,54 @@
+{
+  "shop": "TOKO MAKMUR JAYA",
+  "items": [
+    {
+      "name": "Susu UHT 1L",
+      "qty": 4,
+      "unit_price": 19500,
+      "line_total": 78000,
+      "uncertain": false
+    },
+    {
+      "name": "Roti Tawar",
+      "qty": 2,
+      "unit_price": 16000,
+      "line_total": 32000,
+      "uncertain": false
+    },
+    {
+      "name": "Sabun Mandi",
+      "qty": 5,
+      "unit_price": 4500,
+      "line_total": 22500,
+      "uncertain": false
+    },
+    {
+      "name": "Shampo Sachet",
+      "qty": 12,
+      "unit_price": 1000,
+      "line_total": 12000,
+      "uncertain": false
+    },
+    {
+      "name": "Baterai AA",
+      "qty": 2,
+      "unit_price": 13500,
+      "line_total": 27000,
+      "uncertain": false
+    }
+  ],
+  "stated_total": 171500,
+  "computed_total": 171500,
+  "matches": true,
+  "warnings": [],
+  "raw_model_reply": "{\n    \"shop\": \"TOKO MAKMUR JAYA\",\n    \"items\": [\n        {\n            \"name\": \"Susu UHT 1L\",\n            \"qty\": 4,\n            \"unit_price\": \"19.500\",\n            \"line_total\": \"78.000\",\n            \"uncertain\": false\n        },\n        {\n            \"name\": \"Roti Tawar\",\n            \"qty\": 2,\n            \"unit_price\": \"16.000\",\n            \"line_total\": \"32.000\",\n            \"uncertain\": false\n        },\n        {\n            \"name\": \"Sabun Mandi\",\n            \"qty\": 5,\n            \"unit_price\": \"4.500\",\n            \"line_total\": \"22.500\",\n            \"uncertain\": false\n        },\n        {\n            \"name\": \"Shampo Sachet\",\n            \"qty\": 12,\n            \"unit_price\": \"1.000\",\n            \"line_total\": \"12.000\",\n            \"uncertain\": false\n        },\n        {\n            \"name\": \"Baterai AA\",\n            \"qty\": 2,\n            \"unit_price\": \"13.500\",\n            \"line_total\": \"27.000\",\n            \"uncertain\": false\n        }\n    ],\n    \"total\": \"171.500\"\n}",
+  "elapsed_s": 55.8,
+  "usage": {
+    "completion_tokens": 345,
+    "prompt_tokens": 1092,
+    "total_tokens": 1437,
+    "prompt_tokens_details": {
+      "cached_tokens": 0
+    }
+  }
+}

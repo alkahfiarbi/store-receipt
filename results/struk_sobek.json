@@ -1,0 +1,50 @@
+{
+  "shop": "WARUNG SEJAHTERA",
+  "items": [
+    {
+      "name": "Aqua Galon 19L",
+      "qty": 1,
+      "unit_price": 21000,
+      "line_total": 21000,
+      "uncertain": false
+    },
+    {
+      "name": "Gas LPG 3kg",
+      "qty": 1,
+      "unit_price": 23000,
+      "line_total": 23000,
+      "uncertain": false
+    },
+    {
+      "name": "Beras 10kg",
+      "qty": 1,
+      "unit_price": null,
+      "line_total": null,
+      "uncertain": true
+    },
+    {
+      "name": "Minyak 1L",
+      "qty": 2,
+      "unit_price": 21000,
+      "line_total": 42000,
+      "uncertain": false
+    }
+  ],
+  "stated_total": 221000,
+  "computed_total": 86000,
+  "matches": false,
+  "warnings": [
+    "Beras 10kg: harga tidak terbaca — cek lagi.",
+    "Jumlah item 86.000 tidak sama dengan total struk 221.000 — cek lagi."
+  ],
+  "raw_model_reply": "{\n    \"shop\": \"WARUNG SEJAHTERA\",\n    \"items\": [\n        {\n            \"name\": \"Aqua Galon 19L\",\n            \"qty\": 1,\n            \"unit_price\": \"21.000\",\n            \"line_total\": \"21.000\",\n            \"uncertain\": false\n        },\n        {\n            \"name\": \"Gas LPG 3kg\",\n            \"qty\": 1,\n            \"unit_price\": \"23.000\",\n            \"line_total\": \"23.000\",\n            \"uncertain\": false\n        },\n        {\n            \"name\": \"Beras 10kg\",\n            \"qty\": 1,\n            \"unit_price\": null,\n            \"line_total\": \"0\",\n            \"uncertain\": true\n        },\n        {\n            \"name\": \"Minyak 1L\",\n            \"qty\": 2,\n            \"unit_price\": \"21.000\",\n            \"line_total\": \"42.000\",\n            \"uncertain\": false\n        }\n    ],\n    \"total\": \"221.000\"\n}",
+  "elapsed_s": 24.6,
+  "usage": {
+    "completion_tokens": 277,
+    "prompt_tokens": 906,
+    "total_tokens": 1183,
+    "prompt_tokens_details": {
+      "cached_tokens": 902
+    }
+  }
+}

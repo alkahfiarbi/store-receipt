@@ -1,0 +1,61 @@
+{
+  "shop": "WARUNG BAROKAH",
+  "items": [
+    {
+      "name": "Beras Premium 5kg",
+      "qty": 1,
+      "unit_price": 72000,
+      "line_total": 72000,
+      "uncertain": false
+    },
+    {
+      "name": "Minyak Goreng 2L",
+      "qty": 2,
+      "unit_price": 42000,
+      "line_total": 84000,
+      "uncertain": false
+    },
+    {
+      "name": "Gula Pasir 1kg",
+      "qty": 3,
+      "unit_price": 17500,
+      "line_total": 52500,
+      "uncertain": false
+    },
+    {
+      "name": "Telur Ayam 1kg",
+      "qty": 2,
+      "unit_price": 28000,
+      "line_total": 56000,
+      "uncertain": false
+    },
+    {
+      "name": "Kopi Bubuk 200g",
+      "qty": 1,
+      "unit_price": 24000,
+      "line_total": 24000,
+      "uncertain": false
+    },
+    {
+      "name": "Indomie Goreng",
+      "qty": 10,
+      "unit_price": 3500,
+      "line_total": 35000,
+      "uncertain": false
+    }
+  ],
+  "stated_total": 323500,
+  "computed_total": 323500,
+  "matches": true,
+  "warnings": [],
+  "raw_model_reply": "{\n    \"shop\": \"WARUNG BAROKAH\",\n    \"items\": [\n        {\n            \"name\": \"Beras Premium 5kg\",\n            \"qty\": 1,\n            \"unit_price\": \"72.000\",\n            \"line_total\": \"72.000\",\n            \"uncertain\": false\n        },\n        {\n            \"name\": \"Minyak Goreng 2L\",\n            \"qty\": 2,\n            \"unit_price\": \"42.000\",\n            \"line_total\": \"84.000\",\n            \"uncertain\": false\n        },\n        {\n            \"name\": \"Gula Pasir 1kg\",\n            \"qty\": 3,\n            \"unit_price\": \"17.500\",\n            \"line_total\": \"52.500\",\n            \"uncertain\": false\n        },\n        {\n            \"name\": \"Telur Ayam 1kg\",\n            \"qty\": 2,\n            \"unit_price\": \"28.000\",\n            \"line_total\": \"56.000\",\n            \"uncertain\": false\n        },\n        {\n            \"name\": \"Kopi Bubuk 200g\",\n            \"qty\": 1,\n            \"unit_price\": \"24.000\",\n            \"line_total\": \"24.000\",\n            \"uncertain\": false\n        },\n        {\n            \"name\": \"Indomie Goreng\",\n            \"qty\": 10,\n            \"unit_price\": \"3.500\",\n            \"line_total\": \"35.000\",\n            \"uncertain\": false\n        }\n    ],\n    \"total\": \"323.500\"\n}",
+  "elapsed_s": 55.6,
+  "usage": {
+    "completion_tokens": 414,
+    "prompt_tokens": 1026,
+    "total_tokens": 1440,
+    "prompt_tokens_details": {
+      "cached_tokens": 0
+    }
+  }
+}
