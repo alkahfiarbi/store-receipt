@@ -1,0 +1,4 @@
+models/
+llama.cpp-bin/
+__pycache__/
+*.gguf
