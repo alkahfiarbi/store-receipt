@@ -1,0 +1,122 @@
+{
+  "struk_bersih.png": {
+    "items": [
+      {
+        "name": "Beras Premium 5kg",
+        "qty": 1,
+        "unit_price": 72000
+      },
+      {
+        "name": "Minyak Goreng 2L",
+        "qty": 2,
+        "unit_price": 42000
+      },
+      {
+        "name": "Gula Pasir 1kg",
+        "qty": 3,
+        "unit_price": 17500
+      },
+      {
+        "name": "Telur Ayam 1kg",
+        "qty": 2,
+        "unit_price": 28000
+      },
+      {
+        "name": "Kopi Bubuk 200g",
+        "qty": 1,
+        "unit_price": 24000
+      },
+      {
+        "name": "Indomie Goreng",
+        "qty": 10,
+        "unit_price": 3500
+      }
+    ],
+    "total": 323500
+  },
+  "nota_tulis_tangan.png": {
+    "items": [
+      {
+        "name": "Beras 2kg",
+        "qty": 1,
+        "unit_price": 30000
+      },
+      {
+        "name": "Minyak",
+        "qty": 1,
+        "unit_price": 21000
+      },
+      {
+        "name": "Telur",
+        "qty": 3,
+        "unit_price": 28000
+      },
+      {
+        "name": "Gula 1kg",
+        "qty": 1,
+        "unit_price": 17500
+      },
+      {
+        "name": "Kopi",
+        "qty": 1,
+        "unit_price": 12000
+      }
+    ],
+    "total": 164500
+  },
+  "struk_sulit.png": {
+    "items": [
+      {
+        "name": "Susu UHT 1L",
+        "qty": 4,
+        "unit_price": 19500
+      },
+      {
+        "name": "Roti Tawar",
+        "qty": 2,
+        "unit_price": 16000
+      },
+      {
+        "name": "Sabun Mandi",
+        "qty": 5,
+        "unit_price": 4500
+      },
+      {
+        "name": "Shampo Sachet",
+        "qty": 12,
+        "unit_price": 1000
+      },
+      {
+        "name": "Baterai AA",
+        "qty": 2,
+        "unit_price": 13500
+      }
+    ],
+    "total": 171500
+  },
+  "struk_sobek.png": {
+    "items": [
+      {
+        "name": "Aqua Galon 19L",
+        "qty": 1,
+        "unit_price": 21000
+      },
+      {
+        "name": "Gas LPG 3kg",
+        "qty": 1,
+        "unit_price": 23000
+      },
+      {
+        "name": "Beras 10kg",
+        "qty": 1,
+        "unit_price": 135000
+      },
+      {
+        "name": "Minyak 1L",
+        "qty": 2,
+        "unit_price": 21000
+      }
+    ],
+    "total": 221000
+  }
+}
